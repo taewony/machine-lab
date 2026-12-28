@@ -169,3 +169,4 @@ uv run python check_gpu.py
 - GTX 1060 3GB 모델은 GPU 메모리가 작습니다. `CUDA out of memory`가 나면 batch size를 줄이거나 작은 모델을 사용하세요.
 - 이 수정으로 바뀐 `pyproject.toml`과 `uv.lock`은 RTX 5070용 설정을 덮어쓰지 않도록 **commit하거나 push하지 마세요.**
 - 저장소에서 받은 상태로 되돌리려면 `git restore pyproject.toml uv.lock`을 실행합니다.
+- 로컬의 모든 변경 사항을 무시하고 원격 저장소(remote repo)의 최신 상태로 강제 동기화하려면 git fetch --all과 git reset --hard origin/main 명령어를 순서대로 실행하시면 됩니다.
