@@ -9,8 +9,8 @@
 prices = {'아메리카노':2000,'라떼':3000,'녹차':2500}
 sum = 0
 while True:
-  s = input('음료 종류 또는 종료: ')
-  if s=='종료':
+  s = input('음료 종류 또는 exit: ')
+  if s=='exit':
     break
   elif s in prices:
     n = int(input(f'{s} 주문 수: '))

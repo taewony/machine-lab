@@ -12,9 +12,9 @@ langs = {'Python':0,'C':0,'Java':0,'JavaScript':0}
 
 
 while True:
-  s = input('선호하는 언어(Python,C,Java,JavaScript) 또는 종료: ')
-  if s=='종료':
-    print('종료합니다.')
+  s = input('선호하는 언어(Python,C,Java,JavaScript) 또는 exit: ')
+  if s=='exit':
+    print('exit합니다.')
     break
   elif s in langs:
     langs[s] += 1
@@ -38,10 +38,10 @@ langs = {}
 
 
 while True:
-  s = input('사용 가능한 언어(,로 구분) 또는 종료: ')
+  s = input('사용 가능한 언어(,로 구분) 또는 exit: ')
   s = s.lower()
-  if s=='종료':
-    print('종료합니다.')
+  if s=='exit':
+    print('exit합니다.')
     break
   for a in s.split(','):
     if a in langs:

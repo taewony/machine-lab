@@ -11,8 +11,8 @@ import matplotlib.pyplot as plt
 blood = {'A':0,'B':0,'O':0,'AB':0}
 
 while True:
-  s = input('혈액형(A, B, O, AB) 또는 종료: ')
-  if s=='종료':
+  s = input('혈액형(A, B, O, AB) 또는 exit: ')
+  if s=='exit':
     break
   elif s in blood:
     blood[s] += 1

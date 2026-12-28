@@ -11,8 +11,8 @@ i = 1
 
 
 while True:
-  s = input(f'{i}번 학생 좋아하는 친구(,로 구분) 또는 종료: ')
-  if s=='종료':
+  s = input(f'{i}번 학생 좋아하는 친구(,로 구분) 또는 exit: ')
+  if s=='exit':
     break
   lst.extend(s.split(','))
   i += 1

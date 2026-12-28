@@ -15,8 +15,8 @@ print('수강하고 싶은 강좌를 입력하세요.')
 print('복수 개의 강좌를 입력하려면 콤마로 구분하세요.')
 
 while True:
-  s = input('TOEIC, TOEFL, TOEIC SPEAKING, OPIC, IELTS, 종료: ')
-  if s=='종료':
+  s = input('TOEIC, TOEFL, TOEIC SPEAKING, OPIC, IELTS, exit: ')
+  if s=='exit':
     break
   for a in s.split(','):
     if a in course:
@@ -49,8 +49,8 @@ print('수강하고 싶은 강좌를 입력하세요.')
 print('복수 개의 강좌를 입력하려면 콤마로 구분하세요.')
 
 while True:
-  s = input('TOEIC, TOEFL, TOEIC SPEAKING, OPIC, IELTS, 종료: ')
-  if s=='종료':
+  s = input('TOEIC, TOEFL, TOEIC SPEAKING, OPIC, IELTS, exit: ')
+  if s=='exit':
     break
   for a in s.split(','):
     if a in course:

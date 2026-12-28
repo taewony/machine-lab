@@ -61,9 +61,9 @@ def quiz():
 
 
 while True:
-  sel = int(input('1.등록 2.퀴즈 3.종료: '))
+  sel = int(input('1.등록 2.퀴즈 3.exit: '))
   if sel==3:
-    print('종료합니다.')
+    print('exit합니다.')
     break
   elif sel==1:
     registration()

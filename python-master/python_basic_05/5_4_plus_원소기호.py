@@ -71,9 +71,9 @@ element_name = ['수소','헬륨','리튬','베릴륨','붕소','탄소','질소
 
 
 while True:
-  answer = input('원소 기호, 원소 이름, 종료: ')
-  if answer=='종료':
-    print('종료합니다.')
+  answer = input('원소 기호, 원소 이름, exit: ')
+  if answer=='exit':
+    print('exit합니다.')
     break;
   elif answer in element_symbol:
     idx = element_symbol.index(answer)
