@@ -31,7 +31,9 @@ def check_gpu_specs():
         try:
             x = torch.tensor([1.0, 2.0, 3.0], device="cuda:0")
             print("-" * 55)
-            print(f"GPU 텐서 연산 테스트 성공: {x * 2}")
+            print(f"GPU tensor op * test: {x * 2}")
+            x = torch.randn(1000, 1000, device='cuda')
+            print(f"GPU tensor op @ test: {(x @ x).sum().item()}")  # runs a real GPU kernel
         except Exception as e:
             print(f"GPU 텐서 연산 테스트 실패: {e}")
     else:
