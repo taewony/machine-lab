@@ -1,0 +1,35 @@
+[project]
+name = "machine-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "taewony", email = "engchat@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "seaborn>=0.13.2",
+    "torch>=2.16.0",
+    "torchaudio>=2.11.1",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+machine-lab = "machine_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cuda"
+url = "https://pytorch.org"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cuda" }
+torchvision = { index = "pytorch-cuda" }
+torchaudio = { index = "pytorch-cuda" }
