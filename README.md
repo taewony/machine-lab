@@ -1,9 +1,12 @@
 # machine-lab
 
-Windows PC에서 Git, uv, Python을 처음 설치하고, RTX 5070 GPU로 PyTorch를 실행하는 안내입니다.
-GTX 1060을 쓴다면 [부록](#부록-gtx-1060-pc에서-실행하기)도 함께 보세요.
+> Windows PC에서 Git, uv, Python을 처음 설치하고, RTX 5070 GPU로 PyTorch를 실행하는 안내입니다.
 
-모든 명령은 **PowerShell**에서 실행합니다. (시작 메뉴 → `PowerShell` 검색)
+> **python-master** 및 **modern-ai** 폴더에서 머신러닝 및 딥러닝 실습을 진행하기 위한 환경 세팅 작업입니다.
+
+> 모든 명령은 **PowerShell terminal**에서 실행합니다. (시작 메뉴 → `PowerShell` 검색)
+
+> GTX 1060을 쓴다면 [부록](#부록-gtx-1060-pc에서-실행하기)도 함께 보세요.
 
 ## 1. NVIDIA 드라이버와 CUDA 버전 확인
 
