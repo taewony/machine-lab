@@ -134,11 +134,11 @@ def main():
         return
 
     # torch.compile은 첫 호출 때 컴파일하며, Windows에서는 도구가 없으면 실패할 수 있음
-    try:
-        report("[Level 4-B] Compiled", torch.compile(fused_op), a_fp16, b_fp16, profile)
-    except Exception as e:
-        print(f"[Level 4-B] Compiled           : 실패 ({type(e).__name__})")
-        print("    " + str(e).strip().split("\n")[0])
+    # try:
+    #     report("[Level 4-B] Compiled", torch.compile(fused_op), a_fp16, b_fp16, profile)
+    # except Exception as e:
+    #     print(f"[Level 4-B] Compiled           : 실패 ({type(e).__name__})")
+    #     print("    " + str(e).strip().split("\n")[0])
 
 
 if __name__ == "__main__":
