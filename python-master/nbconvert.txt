@@ -1,4 +1,6 @@
-
+# nbconvert
 pip install nbconvert
-
 jupyter nbconvert --to python *.ipynb
+
+# uvx 사용해서 변환
+uvx --from nbconvert jupyter nbconvert --to script *.ipynb

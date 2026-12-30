@@ -65,6 +65,12 @@ cd D:\builds
 git clone https://github.com/taewony/machine-lab.git
 cd machine-lab
 ```
+이후에는
+```
+git pull
+uv sync
+```
+> uv sync는 pyproject.toml과 uv.lock에 정의된 프로젝트 의존성 명세를 실제 가상환경(.venv)에 동기화하는 명령
 
 ## 5. pyproject.toml 확인 (RTX 5070)
 
